@@ -1,0 +1,59 @@
+/* 5. Navigation menu hover effect */
+.navbar-nav .nav-link {
+    transition: color 0.3s ease, transform 0.3s ease;
+    font-weight: 500;
+}
+.navbar-nav .nav-link:hover {
+    color: #ffc107 !important;
+    transform: translateY(-2px);
+}
+
+/* 8. Unordered list of food items (Custom CSS, no framework) */
+.food-list {
+    list-style-type: none;
+    padding: 0;
+    max-width: 400px;
+}
+.food-list li {
+    background-color: #f4f4f4;
+    border: 2px solid #333;
+    border-radius: 10px;
+    padding: 12px 20px;
+    margin-bottom: 10px;
+    font-family: Arial, sans-serif;
+    transition: background-color 0.3s, color 0.3s;
+    cursor: pointer;
+}
+.food-list li:hover {
+    background-color: #0d6efd;
+    color: #ffffff;
+}
+
+/* 4. FAQ Styles */
+.faq-question {
+    background-color: #0d6efd;
+    color: white;
+    cursor: pointer;
+    padding: 15px;
+    width: 100%;
+    border: none;
+    text-align: left;
+    outline: none;
+    font-size: 18px;
+    border-radius: 5px;
+    margin-top: 10px;
+    transition: 0.4s;
+}
+.faq-question:hover {
+    background-color: #0b5ed7;
+}
+.faq-answer {
+    padding: 0 15px;
+    display: none;
+    background-color: white;
+    border-left: 3px solid #0d6efd;
+    margin-bottom: 10px;
+}
+.faq-answer p {
+    padding-top: 15px;
+}
